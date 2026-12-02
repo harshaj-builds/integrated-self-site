@@ -104,6 +104,8 @@
     var ENDPOINT = 'https://mitibnxiuwzhatrgvzlv.supabase.co/functions/v1/peer-submit';
     var NOT_SEEN = 'I have not seen this';
     // The token is after #, so it never reaches any server log. Remove it from the address bar.
+    // A new link opened in the same tab only changes the hash, which does not reload the page.
+    window.addEventListener('hashchange', function () { location.reload(); });
     var token = decodeURIComponent((location.hash || '').slice(1));
     if (token && history.replaceState) history.replaceState(null, '', location.pathname);
 
