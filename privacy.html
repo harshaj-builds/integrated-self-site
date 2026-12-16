@@ -21,7 +21,7 @@
       <li>We collect what the app needs to work: your account, your answers and what you log</li>
       <li>Only you can see your data, with one exception: friends you connect with in the app see your name, your type and your answers to the daily question. They never see your test scores, your practice or your notes</li>
       <li>Totals such as "How people answered" show counts only, never who answered</li>
-      <li>The app sends nothing you write to an AI provider</li>
+      <li>If you use Pip's coach, a part of the paid Plus plan, your message is sent to our AI provider, Anthropic, to write the reply. The app asks you first, and we do not store your message or the reply. Nothing else you write goes to an AI provider</li>
       <li>Crash reports are always on. Usage data is off unless you turn it on, and never includes your writing</li>
       <li>We never sell your data, show ads, track you across other apps or websites, or collect your location or contacts</li>
       <li>You can export your data any time and delete your account in the app</li>
@@ -55,6 +55,12 @@
     </ul>
     <p>Friends never see your test scores, practices, moves, long calls, good days or the people you added. Removing a friend from People ends this for both of you. If you send an invite with Messages, the app only prepares the text; we do not see who you send it to.</p>
 
+    <h3>Plus</h3>
+    <p>Plus is a subscription you buy through Apple. Apple handles the payment; we never see your card or payment details. RevenueCat, our subscription provider, tells us whether you have Plus. If you are signed in, the app contacts RevenueCat when it opens, also if you never buy anything. RevenueCat receives your random account id, your purchases of Plus, and technical details such as your IP address, device model, iOS version, app version and an identifier that Apple gives a phone for one developer's apps. We store the date your Plus ends.</p>
+
+    <h3>Pip's coach</h3>
+    <p>What you send to the coach is described under <a href="#ai-reads">AI</a> below. We store only how many chats you used each month and when you agreed to use the coach.</p>
+
     <h3>Notifications</h3>
     <p>If you allow notifications, the daily question and practice reminders are scheduled on your phone. For "Friend answered" we store a token that lets us reach your phone. When a friend answers the daily question, we send that token and a short message with their name through Expo, our notification provider, and Apple. You can turn each kind off in Settings. Turning off "Friend answered" deletes the token.</p>
 
@@ -78,7 +84,11 @@
     <p>If you email us from the app, the email includes the app version, build number, device model and iOS version, so we can look into problems.</p>
 
     <h2 id="ai-reads">AI</h2>
-    <p>The app does not send your answers, notes or anything else you write to an AI provider. Earlier versions could write an optional "AI read" of a moment with Anthropic, our AI provider at the time; that feature is switched off. If we add a feature that uses AI, we will update this policy first, and the app will ask you before anything is sent.</p>
+    <p>Pip's coach uses AI made by Anthropic. Before your first chat, the app explains this and asks you. If you choose "Not now", nothing is sent.</p>
+    <p>When you ask the coach, our server sends Anthropic your message, your type, the other person's type and how you know them. We do not add your name, their name, your email or your account id, but anything you type or paste is sent as you wrote it. Leave out names and private details you do not want to send.</p>
+    <p>We do not store or log your message or the reply. Anthropic normally deletes them within 30 days and does not use them to train its AI. It can keep messages flagged for breaking its usage policy for up to 2 years, and longer where the law requires it.</p>
+    <p>AI can get things wrong, and the coach is not a crisis service. If a message seems to be about danger, the app shows how to find help instead of a reply.</p>
+    <p>Nothing else you write in the app is sent to an AI provider. Earlier versions could write an optional "AI read" of a moment with Anthropic; that feature is switched off.</p>
 
     <h2>What we never collect</h2>
     <p>The app does not collect your location, contacts or photos, and it reads no health data from your phone; the only health-related data is what you tap in Good days, or entered in Baseline in an earlier version. It does not track you across other companies' apps or websites. It contains no advertising, and we do not use advertising identifiers.</p>
@@ -87,7 +97,9 @@
     <p>We do not sell your personal information, and we do not share it for advertising. We use these service providers to run the app, and they receive only what they need:</p>
     <ul>
       <li><strong>Supabase</strong>: stores your account and app data, handles sign-in and email sign-in links, runs our server functions and keeps your data exports</li>
-      <li><strong>Apple</strong>: Sign in with Apple, if you use it. When you delete your account, we ask Apple to revoke the app's access to your Apple account. Apple also delivers "Friend answered" notifications</li>
+      <li><strong>Apple</strong>: Sign in with Apple, if you use it. When you delete your account, we ask Apple to revoke the app's access to your Apple account. Apple also delivers "Friend answered" notifications, and sells and bills Plus</li>
+      <li><strong>RevenueCat</strong>: keeps track of who has Plus</li>
+      <li><strong>Anthropic</strong>: writes the coach's replies, only if you use the coach</li>
       <li><strong>Expo</strong>: sends "Friend answered" notifications to Apple: your phone's token and the message text</li>
       <li><strong>Google</strong>: Google Sign-In, if you use it, and fonts on the invite page</li>
       <li><strong>Sentry</strong>: crash reports</li>
@@ -104,7 +116,8 @@
     <ul>
       <li>We keep your data for as long as you have an account</li>
       <li><strong>Export</strong>: Settings &gt; Export my data creates a file with your data that you can download for 24 hours. The file stays in private storage until you delete your account</li>
-      <li><strong>Delete</strong>: Settings &gt; Delete account removes your account and all of its data, within 30 days. You also disappear from your friends' lists, except that a friend who typed in a name for you keeps that name</li>
+      <li><strong>Delete</strong>: Settings &gt; Delete account removes your account and all of its data, within 30 days. You also disappear from your friends' lists, except that a friend who typed in a name for you keeps that name. We also ask RevenueCat to delete its record of you. Apple keeps its own record of your purchases</li>
+      <li>Deleting your account does not cancel Plus. Cancel it first in your Apple subscriptions so you are not charged again</li>
       <li>"Not now" accounts are kept until you delete them in Settings. If you delete the app without deleting the account, we cannot tell which account was yours</li>
       <li>Crash reports and usage events already sent are tied only to a random id and are kept for those providers' standard retention periods</li>
       <li>You can also ask us to delete your data by emailing <a href="mailto:support@integratedself.app">support@integratedself.app</a></li>
