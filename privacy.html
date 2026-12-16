@@ -30,7 +30,7 @@
     <h2>What we collect and why</h2>
 
     <h3>Your account</h3>
-    <p>If you sign in, your email address and the sign-in method you chose (Apple, Google or an email link). If you sign in with Apple or Google, that company gives us an account id, your email (Apple may give a private relay address) and your name; Google also gives a link to your profile photo. You can change the name the app shows. We use these to create your account, sign you in and keep your data with you across phones.</p>
+    <p>If you sign in, your email address and the sign-in method you chose (Apple, Google or an email link). If you sign in with Apple or Google, that company gives us an account id, your email (Apple may give a private relay address) and your name; Google also gives a link to your profile photo. If you use an email link, Brevo, our email provider, delivers the email to you. You can change the name the app shows. We use these to create your account, sign you in and keep your data with you across phones.</p>
     <p>If you choose "Not now" instead, we create an account with a random id and no email or name. Your data is stored with that id. You can sign in later and keep it.</p>
 
     <h3>Your type, plan and tests</h3>
@@ -80,7 +80,7 @@
     <p>If you turn on "Share anonymous usage data" in Privacy and data, the app sends PostHog, our analytics provider, a short list of events, such as finishing an onboarding step, finishing a test or sending an invite, with fixed values only (for example which side a test was about), never text you wrote. Each event also includes a random analytics id, a session id, the time, the app version, the device type and model, the operating system, your language setting and time zone, and, once you are signed in, your random internal user id. We do not look up your location from your IP address. It is off until you turn it on. Turning it off stops sending and resets the analytics id.</p>
 
     <h3>Website visits</h3>
-    <p>Our website and invite pages are hosted on GitHub Pages, which records visitors' IP addresses and browser details in its server logs. An invite link contains the invite code, so the code can appear in those logs too. The invite page asks our server for the first name that goes with the code, and loads fonts from Google Fonts, so Google also receives the visitor's IP address and browser details. When you email support, your message passes through our domain provider, Namecheap, which forwards it to our inbox.</p>
+    <p>Our website and invite pages are hosted on GitHub Pages, which records visitors' IP addresses and browser details in its server logs. An invite link contains the invite code, so the code can appear in those logs too. The invite page asks our server for the first name that goes with the code. When you email support, your message passes through our domain provider, Namecheap, which forwards it to our inbox.</p>
     <p>If you email us from the app, the email includes the app version, build number, device model and iOS version, so we can look into problems.</p>
 
     <h2 id="ai-reads">AI</h2>
@@ -101,7 +101,8 @@
       <li><strong>RevenueCat</strong>: keeps track of who has Plus</li>
       <li><strong>Anthropic</strong>: writes the coach's replies, only if you use the coach</li>
       <li><strong>Expo</strong>: sends "Friend answered" notifications to Apple: your phone's token and the message text</li>
-      <li><strong>Google</strong>: Google Sign-In, if you use it, and fonts on the invite page</li>
+      <li><strong>Google</strong>: Google Sign-In, if you use it</li>
+      <li><strong>Brevo</strong>: delivers sign-in emails, if you sign in with an email link: your email address and the email itself</li>
       <li><strong>Sentry</strong>: crash reports</li>
       <li><strong>PostHog</strong>: usage data, only if you turn it on</li>
       <li><strong>GitHub</strong>: hosts our website and the invite page</li>
@@ -115,7 +116,7 @@
     <h2>Keeping and deleting your data</h2>
     <ul>
       <li>We keep your data for as long as you have an account</li>
-      <li><strong>Export</strong>: Settings &gt; Export my data creates a file with your data that you can download for 24 hours. The file stays in private storage until you delete your account</li>
+      <li><strong>Export</strong>: Settings &gt; Export my data creates a file with your data that you can download for 24 hours. The file is kept in private storage and deleted soon after that</li>
       <li><strong>Delete</strong>: Settings &gt; Delete account removes your account and all of its data, within 30 days. You also disappear from your friends' lists, except that a friend who typed in a name for you keeps that name. We also ask RevenueCat to delete its record of you. Apple keeps its own record of your purchases</li>
       <li>Deleting your account does not cancel Plus. Cancel it first in your Apple subscriptions so you are not charged again</li>
       <li>"Not now" accounts are kept until you delete them in Settings. If you delete the app without deleting the account, we cannot tell which account was yours</li>
