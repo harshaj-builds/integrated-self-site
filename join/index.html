@@ -41,8 +41,8 @@
   (function () {
     // docs/spec-v45.md "Invite link and invite page". With the app on the phone, iOS opens the app
     // instead of this page (/.well-known/apple-app-site-association).
-    var SUPABASE = '__SUPABASE_URL__';
-    var KEY = '__PUBLISHABLE_KEY__'; // the app's public key, filled in only when the page goes online
+    var SUPABASE = 'https://mitibnxiuwzhatrgvzlv.supabase.co';
+    var KEY = 'sb_publishable_L3ffhNIC9TrOIF2MUKf9jw_tUpyzjAV'; // the app's public key, filled in only when the page goes online
     var code = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
     document.getElementById('code').textContent = code;
     if (code.length !== 8) return;
