@@ -21,7 +21,7 @@
     .who { font-family: Newsreader, Georgia, serif; font-weight: 600; font-size: 38px; line-height: 46px; letter-spacing: -0.6px; color: var(--purple); margin: 0 0 28px; text-wrap: balance; }
     .get { font-size: 19px; line-height: 27px; font-weight: 600; margin: 0; }
     .code { margin: 14px 0 0; padding: 18px 20px; border-radius: 18px; background: var(--card); font-family: Newsreader, Georgia, serif; font-weight: 600;
-      font-size: 44px; line-height: 52px; letter-spacing: 6px; text-align: center; user-select: all; -webkit-user-select: all; }
+      font-size: min(44px, 10.5vw); line-height: 1.2; letter-spacing: min(6px, 1.2vw); white-space: nowrap; text-align: center; user-select: all; -webkit-user-select: all; }
     .spacer { flex: 1; min-height: 40px; }
     .button { display: flex; align-items: center; justify-content: center; height: 58px; border-radius: 29px; background: var(--purple); color: #FFFFFF;
       font-size: 19px; font-weight: 600; text-decoration: none; }
@@ -35,15 +35,14 @@
     <p class="get">Get Integrated Self, then enter this code:</p>
     <p class="code" id="code" aria-live="polite"></p>
     <div class="spacer"></div>
-    <!-- While testing: the public TestFlight link. After release: the App Store page. -->
-    <a class="button" id="get" href="__GET_THE_APP_LINK__">Get the app</a>
+    <a class="button" id="get" href="https://apps.apple.com/app/id6842227087">Get the app</a>
   </main>
   <script>
   (function () {
     // docs/spec-v45.md "Invite link and invite page". With the app on the phone, iOS opens the app
     // instead of this page (/.well-known/apple-app-site-association).
     var SUPABASE = '__SUPABASE_URL__';
-    var KEY = '__PUBLISHABLE_KEY__'; // the public key the app uses; filled in when the page is turned on
+    var KEY = '__PUBLISHABLE_KEY__'; // the app's public key, filled in only when the page goes online
     var code = (new URLSearchParams(location.search).get('code') || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
     document.getElementById('code').textContent = code;
     if (code.length !== 8) return;
