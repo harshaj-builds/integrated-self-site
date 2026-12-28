@@ -13,7 +13,7 @@
     <a class="home-link" href="index.html">&larr; Home</a>
 
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 23, 2026</p>
+    <p class="updated">Effective [date this goes live]</p>
 
     <h2>Who we are</h2>
     <p>Integrated Self is an iOS app for self-reflection, published by Harsha Jain ("we", "us"). This policy explains what the app and the website integratedself.app collect, why, who else receives it, and the choices you have. Questions go to <a href="mailto:support@integratedself.app">support@integratedself.app</a>.</p>
@@ -23,7 +23,7 @@
       <li>We collect what the app needs to work: your account, your answers and what you log</li>
       <li>Only you can see your data, with one exception: friends you connect with in the app see your name, your type and your answers to the daily question. They never see your test scores, your practice or your notes</li>
       <li>The totals in This or that show counts only, never who answered</li>
-      <li>If you use the coach, a part of the paid Plus plan, your message is sent to our AI provider, Anthropic, to write the reply. It’s sent with both your types and how you know them. The app asks you first, and we do not store your message or the reply. Nothing else you write goes to an AI provider</li>
+      <li>If you use the coach, a part of the paid Plus plan, your messages are sent to our AI provider, Anthropic, to write the replies. They’re sent with both your types, how you know them, and what the coach remembers about you two. The app asks you first, and we do not store any of it. What the coach remembers stays on your phone, and you can clear it anytime. Nothing else you write goes to an AI provider</li>
       <li>Crash reports are always on. Usage data is off unless you turn it on, and never includes your writing</li>
       <li>We never sell your data, show ads, track you across other apps or websites, or collect your location or contacts</li>
       <li>You can export your data any time and delete your account in the app</li>
@@ -61,7 +61,7 @@
     <p>Plus is a subscription you buy through Apple. Apple handles the payment; we never see your card or payment details. RevenueCat, our subscription provider, tells us whether you have Plus. If you are signed in, the app contacts RevenueCat when it opens, also if you never buy anything. RevenueCat receives your random account id, your purchases of Plus, and technical details such as your IP address, device model, iOS version, app version and an identifier that Apple gives a phone for one developer's apps. We store the date your Plus ends.</p>
 
     <h3>The coach</h3>
-    <p>What you send to the coach is described under <a href="#ai-reads">AI</a> below. We store only how many chats you used each month and when you agreed to use the coach.</p>
+    <p>What you send to the coach is described under <a href="#ai-reads">AI</a> below. We store only how many chats you used each month, how many replies your latest chat has had (with a random number for that chat, so the limit of 20 replies works), and when you agreed to use the coach.</p>
 
     <h3>Notifications</h3>
     <p>If you allow notifications, the daily question and practice reminders are scheduled on your phone. For "Friend answered" we store a token that lets us reach your phone. When a friend answers the daily question, we send that token and a short message with their name through Expo, our notification provider, and Apple. You can turn each kind off in Settings. Turning off "Friend answered" deletes the token.</p>
@@ -87,9 +87,10 @@
 
     <h2 id="ai-reads">AI</h2>
     <p>The coach uses AI made by Anthropic. Before your first chat, the app explains this and asks you. If you choose "Not now", nothing is sent.</p>
-    <p>When you ask the coach, our server sends Anthropic your message, your type, the other person's type and how you know them. We do not add your name, their name, your email or your account id, but anything you type or paste is sent as you wrote it. Leave out names and private details you do not want to send.</p>
-    <p>We do not store or log your message or the reply. Anthropic normally deletes them within 30 days and does not use them to train its AI. It can keep messages flagged for breaking its usage policy for up to 2 years, and longer where the law requires it.</p>
-    <p>AI can get things wrong, and the coach is not a crisis service. If a message seems to be about danger, the app shows how to find help instead of a reply.</p>
+    <p>Each time you write to the coach, our server sends Anthropic the chat so far, your type, the other person's type, how you know them, and what the coach remembers about the two of you. We do not add your name, their name, your email or your account id, but anything you type or paste is sent as you wrote it. Leave out names and private details you do not want to send.</p>
+    <p>What the coach remembers: after each reply, the app keeps a few short notes about you and that person, from what you said, and the insights between you two that you said yes to. They are kept only on your phone, for your account, and are left out of iCloud and computer backups, so they are not in your data export either. The person's name is left out of them. The coach is told not to keep health, money, legal or sexual details. You can delete them with "Clear what the coach remembers" on the person's page; removing the person, or deleting your account, deletes them too.</p>
+    <p>We do not store or log your messages, the replies or what the coach remembers. Leaving the chat forgets it. Anthropic normally deletes messages within 30 days and does not use them to train its AI. It can keep messages flagged for breaking its usage policy for up to 2 years, and longer where the law requires it.</p>
+    <p>AI can get things wrong, and the coach is not a crisis service. If a message seems to be about danger, the app shows how to find help instead of a reply, ends the chat and keeps nothing from it.</p>
     <p>Nothing else you write in the app is sent to an AI provider. Earlier versions could write an optional "AI read" of a moment with Anthropic; that feature is switched off.</p>
 
     <h2>What we never collect</h2>
